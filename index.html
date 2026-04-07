@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday My Love ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+.page {
+    display: none;
+    height: 100vh;
+    padding: 40px;
+    font-size: 28px;
+    animation: fade 1.5s;
+}
+
+.active {
+    display: block;
+}
+
+h1 {
+    font-size: 60px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 22px;
+    border: none;
+    border-radius: 25px;
+    background: white;
+    color: #ff4b5c;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+button:hover {
+    background: yellow;
+}
+
+@keyframes fade {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+    <h1>🎉 Happy Birthday Vaidu 🎂</h1>
+    <p>
+        Aaj ka din special nahi…  
+        bahut zyada special hai 😍  
+    </p>
+    <button onclick="nextPage(2)">Next ➡️</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+    <p>
+        Kyunki aaj meri life ki sabse beautiful ladki ka birthday hai 💖  
+        Aur haan… woh tum ho 😌❤️  
+    </p>
+    <button onclick="nextPage(3)">Next ➡️</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+    <p>
+        Tum meri life ki WiFi ho 📶😂  
+        Tumhare bina connection hi nahi aata 😭💔  
+    </p>
+    <button onclick="nextPage(4)">Next ➡️</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="page4">
+    <p>
+        Kabhi kabhi tum irritate bhi karti ho 😤  
+        Par phir bhi… tum hi meri favourite ho 😍💘  
+    </p>
+    <button onclick="nextPage(5)">Next ➡️</button>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page" id="page5">
+    <p>
+        Agar life ek game hai 🎮  
+        Toh main tumhare saath hi jeetna chahta hoon 💯❤️  
+    </p>
+    <button onclick="nextPage(6)">Next ➡️</button>
+</div>
+
+<!-- PAGE 6 -->
+<div class="page" id="page6">
+    <p>
+        I love you sooo muchhhhh 😭💖  
+        Happy Birthday meri jaan 🎂❤️  
+    </p>
+    <button onclick="nextPage(7)">Last Surprise 🎁</button>
+</div>
+
+<!-- PAGE 7 -->
+<div class="page" id="page7">
+    <p>
+        Ek last question 😏💖  
+        Kya tum mujhe hamesha pyaar karogi?
+    </p>
+
+    <button onclick="yesLove()">YES 😍</button>
+    <button onclick="noLove()">NO 😡</button>
+
+    <p id="answer"></p>
+</div>
+
+<script>
+function nextPage(pageNumber) {
+    let pages = document.querySelectorAll(".page");
+    pages.forEach(p => p.classList.remove("active"));
+
+    document.getElementById("page" + pageNumber).classList.add("active");
+}
+
+function yesLove() {
+    document.getElementById("answer").innerHTML =
+    "Awwww 😭❤️ Mujhe pata tha! I love you forever 💖💖💖";
+}
+
+function noLove() {
+    document.getElementById("answer").innerHTML =
+    "Galat answer 😡 Dobara socho 😂❤️";
+}
+</script>
+
+</body>
+</html>
